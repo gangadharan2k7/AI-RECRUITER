@@ -1,0 +1,22 @@
+Senior ML Engineer - Search & Ranking
+
+We are looking for a Senior ML Engineer to join our AI team and build next-generation search and ranking systems.
+
+Requirements:
+- 5+ years of experience in machine learning engineering
+- Strong experience with ranking systems, retrieval pipelines, and recommendation engines
+- Production ML deployment experience with model serving at scale
+- Experience with embeddings, vector search, and semantic search
+- Python, PyTorch, and Kubernetes proficiency
+- Experience with evaluation frameworks, A/B testing, and metrics (NDCG, MRR)
+- Hybrid retrieval and learning to rank experience is a plus
+
+Nice to have:
+- LLM engineering and RAG systems experience
+- Vector database experience (FAISS, Pinecone)
+- ML platform and MLOps background
+
+We are a product company building consumer-facing AI products at scale.
+Senior level role. Remote friendly.
+
+Hiring intent: Team growth for our search relevance engineering initiative.

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Caches & runtime outputs
+.cache/
+outputs/*.csv
+outputs/*.xlsx
+!outputs/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Model cache (HuggingFace downloads separately)
+*.pkl

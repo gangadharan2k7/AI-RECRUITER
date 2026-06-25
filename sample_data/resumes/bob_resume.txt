@@ -1,0 +1,10 @@
+Bob Jones
+Email: bob@email.com
+Phone: 987-654-3210
+Location: San Francisco, CA
+Role: Junior Developer
+Company: StartupInc
+Experience: 2 years
+Education: Diploma in Software Development
+Skills: Python, HTML, CSS, Javascript, MySQL, Git
+Summary: Enthusiastic junior software engineer with experience building web pages and working with SQL databases.

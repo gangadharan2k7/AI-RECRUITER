@@ -1,0 +1,10 @@
+Alice Smith
+Email: alice@email.com
+Phone: 123-456-7890
+Location: New York, NY
+Role: Senior Python Developer
+Company: TechCorp
+Experience: 6 years
+Education: Bachelor of Science in Computer Science
+Skills: Python, Django, React, SQL, AWS, Git, Linux
+Summary: Experienced developer specializing in Django backends and React frontends. Proven track record of scaling cloud applications on AWS.
